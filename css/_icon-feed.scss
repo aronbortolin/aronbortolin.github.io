@@ -23,16 +23,10 @@
 
 		.icon {
 			width: auto;
-			height: 40px;
+			height: 36px;
+			width: auto;
 			fill: $purple;
 			display: block;
-			&.adobe {
-				height: 42px;
-			}
-
-			&.wordpress {
-				height: 52px;
-			}
 		}
 
 		.thumb-container {
@@ -40,7 +34,7 @@
 		}
 
 		.heading {
-			font-family: $figtree;
+			font-family: $hanken;
 			font-size: 21px;
 			display: block;
 			letter-spacing: 0;
@@ -53,7 +47,7 @@
 			font-family: $figtree;
 			font-size: 14px;
 			color: $gray;
-			font-weight: 500;
+			font-weight: 400;
 			margin-bottom: 20px;
 			line-height: 1.5;
 			letter-spacing: 0;

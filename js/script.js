@@ -176,10 +176,10 @@
 		$('.header .hamburger-icon').removeClass('active');
 
 		if ($(window).width() < 1025) {
-		    $('html, body').animate({scrollTop: $('#' + section).offset().top -70 }, 1000);
+		    $('html, body').animate({scrollTop: $('#' + section).offset().top -60 }, 1000);
 		}
 		else {
-		    $('html, body').animate({scrollTop: $('#' + section).offset().top -70 }, 'slow');
+		    $('html, body').animate({scrollTop: $('#' + section).offset().top -60 }, 'slow');
 		}
 	});
 
@@ -198,7 +198,7 @@
 	$(window).scroll(function(e) {
 	    var windscroll = $(window).scrollTop();
 	    $('.content-block').each(function(i) {
-	    	if ($(this).position().top <= windscroll + 71) {
+	    	if ($(this).position().top <= windscroll + 61) {
 	    		$('.js-main-nav li.active').removeClass('active');
 	    		$('.js-main-nav li').eq(i).addClass('active');
 
@@ -231,8 +231,8 @@
 		rect1 = { x1: scrollLeft, y1: scrollTop, x2: scrollLeft + $window.width(), y2: scrollTop + $window.height() },
 		rect2 = { x1: offset.left, y1: offset.top, x2: offset.left + $e.width(), y2: offset.top + $e.height() };
 		return {
-			left: offset.left - scrollLeft,
-			top: offset.top - scrollTop,
+		    left: offset.left + $e.outerWidth() - 10,
+		    top: offset.top + $e.outerHeight() - 8,
 		};
 	}
 

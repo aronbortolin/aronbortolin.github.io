@@ -31,16 +31,16 @@
 			color: lighten($gray,15%);
 			overflow: hidden;
 			display: inline-block;
-			padding: 0 0 4px;
+			padding: 0 0 3px;
 			text-transform: uppercase;
 			&:after {
 				content: '';
 			    position: absolute;
-			    bottom: -7px;
+			    bottom: -5px;
 			    left: 0;
 			    right: 0;
 			    display: block;
-			    height: 3px;
+			    height: 2px;
 			    background-color: $purple;
 			    width: 100%;
 			    margin: 0 auto;
@@ -57,13 +57,13 @@
 	}
 
 	.logo {
-		height: auto;
-		width: 200px;
+		height: 24px;
+		width: auto;
 		display: block;
 		margin: 76px auto 80px;
 		.icon {
-			height: auto;
-			width: 200px;
+			height: 24px;
+			width: auto;
 			fill: $white;
 		}
 	}
@@ -167,8 +167,8 @@
 @media only screen and (max-width: 1024px) and (min-width: 641px) {
 	.footer { padding: 70px 15px; }
 	.footer .row { display: block; }
-	.footer .logo { display: block; margin: 76px auto 80px; width: auto; height: 30px; }
-	.footer .logo .icon { width: auto; height: 30px; }
+	.footer .logo { display: block; margin: 76px auto 80px; width: auto; height: 24px; }
+	.footer .logo .icon { width: auto; height: 24px; }
 }
 
 @media only screen and (max-width: 960px) and (min-width: 641px) { 
@@ -193,8 +193,8 @@
 	.footer { padding: 40px 5px; }
 	.footer .large-push-4 { margin-top: 20px; }
 	.footer .row { display: block; }
-	.footer .logo { display: block; margin: 56px auto 60px; width: auto; height: 25px; }
-	.footer .logo .icon { width: auto; height: 25px; }
+	.footer .logo { display: block; margin: 56px auto 60px; width: auto; height: 20px; }
+	.footer .logo .icon { width: auto; height: 20px; }
 	.footer .copyright { margin-top: 0; }
 }
 

@@ -1,28 +1,28 @@
 .button-group {
 	@include inline-flex;
 	@include align-items($value: center);
+	justify-content: inherit;
 	flex-wrap: wrap;
-	margin: -3px -3px 27px;
-	font-size: 0;
+	gap: 12px;
+	margin-bottom: 30px;
 	.button {
-		margin: 3px;
+		margin: 0;
 	}
 }
 
 .button {
 	position: relative;
 	font-family: $figtree;
-	font-weight: 700;
-	padding: 16px 24px 14px;
-	font-size: 14px;
+	font-weight: 600;
+	padding: 14px 24px 12px;
+	font-size: 16px;
 	min-width: 150px;
 	line-height: 1;
 	border-radius: 6px;
 	letter-spacing: 0.01em;
 	background-color: $purple;
-	border: solid 1px $purple;
+	border: solid 2px $purple;
 	color: $white;
-	text-transform: uppercase;
 	@include transition("200ms all ease-in-out");
 	overflow: hidden;
 	&:before {
@@ -93,8 +93,8 @@
 		color: $purple;
 		border-color: $purple;
 		@include hover-state {
-			background-color: $purple;
-			color: $white;
+			background-color: $white;
+			color: $purple;
 		}
 
 		&.white {
@@ -136,5 +136,12 @@
 		    height: 18px;
 			margin: 0 auto;
 		}
+	}
+}
+
+@media only screen and (max-width: 640px) {
+	.button {
+		font-size: 14px!important;
+		min-width: 120px!important;
 	}
 }

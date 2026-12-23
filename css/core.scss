@@ -44,7 +44,7 @@ html, p, a {
 }
 
 h1, h2, h3, h4, h5, h6 {
-	font-family: $figtree;
+	font-family: $hanken;
 	margin: 0 0 30px;
 }
 
@@ -126,8 +126,7 @@ hr {
 		}
 	}
 
-	.header .actions,
-	.header .logo .icon {
+	.header .actions {
 		visibility: hidden;
 	}
 

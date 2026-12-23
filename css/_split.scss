@@ -52,16 +52,18 @@
     h1, h2 {
         position: relative;
         color: $black;
-        font-size: 72px;
+        font-size: 65px;
         letter-spacing: -0.01em;
         font-weight: 800;
         line-height: 0.95;
+        text-wrap: balance;
         display: block;
     }
 
     p {
-        max-width: 400px;
+        // max-width: 400px;
         margin: 0 0 30px;
+        text-wrap: balance;
         strong {
             font-weight: 500;
         }
@@ -79,8 +81,8 @@
     .image-container {
         border-radius: 0;
         img {
-            height: calc(100vh - 70px);
-            height: calc(100svh - 70px);
+            height: calc(100vh - 60px);
+            height: calc(100svh - 60px);
             min-height: 600px; 
             // max-height: 1100px; 
             width: 100%;
@@ -243,15 +245,17 @@
 }
 
 @media only screen and (max-width: 1260px) and (min-width: 1025px) { 
-    .split-hero .image-container img { height: 600px; min-height: 600px; }    
+    .split-hero .image-container img { height: 600px; min-height: 600px; }
+    .split-hero .text-container h1, .split-hero .text-container h2 { font-size: 56px; } 
+    .split-image.custom .image-left .text-container p { font-size: 16px; }
 }
 
 @media only screen and (max-width: 1180px) and (min-width: 1025px) { 
 
 }
 
-@media only screen and (max-width: 1100px) and (min-width: 1025px) { 
-    .split-image.custom .image-left .text-container p { font-size: 16px; }
+@media only screen and (max-width: 1100px) and (min-width: 1025px) {
+
 }
 
 /* Medium screens */
@@ -259,7 +263,7 @@
 @media only screen and (max-width: 1024px) and (min-width: 641px) {
     .split-hero .image-container img { height: 600px; min-height: 600px; }
     .split-hero .text-container .overline { margin: 0 0 30px; }
-    .split-hero .text-container h1, .split-hero .text-container h2 { font-size: 60px; }
+    .split-hero .text-container h1, .split-hero .text-container h2 { font-size: 56px; }
     .split-hero .split .text-container { padding: 0 30px; }
     
     .split-image .image-left .text-container { padding: 0 0 0 30px; }
@@ -283,6 +287,7 @@
     .split-hero .text-container .overline { margin: 0 0 15px; }
     .split-hero .split .text-container h1, .split-hero .split .text-container h2, { font-size: 52px; }
     .split-hero .text-container p { margin: 0 auto 30px; }
+    .split-hero .button-group { @include justify-content($value: center); }
 
     .split-hero .image-left .text-container, .split-hero .text-container { padding: 0; width: 100%; }
     .split-hero .split .image-container { width: 100%; margin-bottom: 20px; }
@@ -311,8 +316,9 @@
     .split-hero .split .image-container { margin-bottom: 40px; display: none; }
     .split-hero .split .text-container { width: 100%; padding: 0 20px; text-align: center; max-width: 500px; }
     .split-hero .text-container .overline { margin: 0 0 15px; }
-    .split-hero .split .text-container h1, .split-hero .split .text-container h2, { font-size: 52px; }
+    .split-hero .split .text-container h1, .split-hero .split .text-container h2, { font-size: 42px; }
     .split-hero .text-container p { margin: 0 auto 30px; }
+    .split-hero .button-group { @include justify-content($value: center); }
 
     .split-image .image-left .text-container, .split-image .text-container { padding: 0; width: 100%; }
     .split .image-container { width: 100%; margin-bottom: 20px; }
@@ -328,16 +334,12 @@
 }
 
 @media only screen and (max-width: 480px) {
-    .split-hero .split .text-container { max-width: 350px; }
-    .split-hero .split .text-container h1, .split-hero .split .text-container h2, { font-size: 42px; }
-    .split-hero .text-container p { font-size: 16px; max-width: 240px; }
-    .split-hero .text-container p strong { display: none; }    
+    .split-hero .split .text-container h1, .split-hero .split .text-container h2, { font-size: 40px; }
+    .split-hero .text-container p { font-size: 16px; }
 }
 
 @media only screen and (max-width: 400px) { 
-    .split-hero .split .text-container h1, .split-hero .split .text-container h2, { font-size: 42px; }
-    .split-hero .text-container p { font-size: 16px; max-width: 240px; }
-    .split-hero .text-container p strong { display: none; }
+
 }
 
 @media only screen and (max-width: 320px) { 
