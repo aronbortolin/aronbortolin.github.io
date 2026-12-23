@@ -479,10 +479,12 @@
 	.header .logo { height: 21px; }
 	.header .logo .icon { height: 21px; }
 	.header .logo .icon path {
-		display: none;
-		&:first-of-type {
-			display: block;
-		}
+	    display: none;
+	    transform: none !important;
+	    transition: none !important;
+	    &:first-of-type {
+	        display: block;
+	    }
 	}
 }
 
@@ -524,10 +526,12 @@
 	.header .logo { height: 21px; }
 	.header .logo .icon { height: 21px; }
 	.header .logo .icon path {
-		display: none;
-		&:first-of-type {
-			display: block;
-		}
+	    display: none;
+	    transform: none !important;
+	    transition: none !important;
+	    &:first-of-type {
+	        display: block;
+	    }
 	}
 }
 
