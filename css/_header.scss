@@ -479,9 +479,11 @@
 	.header .logo { height: 21px; }
 	.header .logo .icon { height: 21px; }
 	.header .logo .icon path {
-		@include transform(translateY(80px));
+	    display: none;
+	    transform: none !important;
+	    transition: none !important;
 	    &:first-of-type {
-	    	@include transform(translateY(0));
+	        display: block;
 	    }
 	}
 }
@@ -524,9 +526,11 @@
 	.header .logo { height: 21px; }
 	.header .logo .icon { height: 21px; }
 	.header .logo .icon path {
-		@include transform(translateY(80px));
+	    display: none;
+	    transform: none !important;
+	    transition: none !important;
 	    &:first-of-type {
-	    	@include transform(translateY(0));
+	        display: block;
 	    }
 	}
 }
