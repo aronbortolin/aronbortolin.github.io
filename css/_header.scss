@@ -5,7 +5,7 @@
 	top: 0;
 	background-color: $white;
 	height: 60px;
-	padding: 0 35px;
+	padding: 0 15px;
 	z-index: 1402;
 	@include flexbox;
 	@include align-items($value: center);
@@ -65,15 +65,14 @@
 		top: 0;
 		display: block;
 		width: 22px;
-		height: 10px;
+		height: 14px;
 		margin: 0 auto;
 		cursor: pointer;
 		z-index: 0;
 		@include transition("200ms all ease-in-out");
-
 		&.active {
 			.top {
-				transform: translateY(5px) translateX(0) rotate(45deg);
+				transform: translateY(6px) translateX(0) rotate(45deg);
 			}
 
 			.middle {
@@ -81,7 +80,7 @@
 			}
 
 			.bottom {
-				transform: translateY(-5px) translateX(0) rotate(-45deg);
+				transform: translateY(-6px) translateX(0) rotate(-45deg);
 			}
 		}
 
@@ -98,12 +97,12 @@
 			cursor: pointer;
 
 			&:nth-of-type(2) {
-				top: 5px;
+				top: 6px;
 				opacity: 0;
 			}
 
 			&:nth-of-type(3) {
-				top: 10px;
+				top: 12px;
 			}
 		}
 	}
@@ -298,7 +297,7 @@
 	.dot {
 		position: fixed;
 		top: 34px!important;
-		left: 75px!important;
+		left: 55px!important;
 		height: 7px;
 		width: 7px;
 		background-color: $purple;
@@ -377,11 +376,9 @@
 	display: block;
 	position: fixed;
 	z-index: 1403;
-
 	opacity: 0;
 	transform: scale(0);
 	animation: dotReveal 650ms ease-in-out 1.5s forwards;
-
 	@include transition("650ms all ease-in-out");
 }
 
@@ -392,6 +389,21 @@
 	}
 }
 
+.mobile-dot {
+	height: 7px;
+	width: 7px;
+	border-radius: 50%;
+	background-color: $purple;
+	position: absolute;
+	bottom: 0;
+	left: 25px;
+	z-index: 10;
+	opacity: 0;
+	transform: scale(0);
+	animation: dotReveal 650ms ease-in-out 0.5s forwards;
+	@include transition("650ms all ease-in-out");
+	display: none;
+}
 
 /*============================================================
 	Media Queries
@@ -462,8 +474,16 @@
 	.header .hamburger-link { height: 60px; width: 50px; }
 	.header .actions a { height: 59px; }
 
-	.scrolled .dot { top: 33px!important; left: 45px!important; }
-	.dot { height: 8px; width: 8px; }
+	.scrolled .dot, .dot { top: 33px!important; left: 45px!important; height: 7px; width: 7px; background-color: $purple; display: none; }
+	.mobile-dot { display: block; }
+	.header .logo { height: 21px; }
+	.header .logo .icon { height: 21px; }
+	.header .logo .icon path {
+		display: none;
+		&:first-of-type {
+			display: block;
+		}
+	}
 }
 
 @media only screen and (max-width: 960px) and (min-width: 641px) { 
@@ -499,8 +519,16 @@
 	.header { box-shadow: none; }
 	.header.shadow { -webkit-box-shadow: 0px 20px 30px 0px rgba(28,9,80,0.05); -moz-box-shadow: 0 20px 30px 0px rgba(28,9,80,0.05); box-shadow: 0px 20px 30px 0px rgba(28,9,80,0.05); }
 
-	.scrolled .dot { top: 33px!important; left: 45px!important; }
-	.dot { height: 7px; width: 7px; }
+	.scrolled .dot, .dot { top: 33px!important; left: 45px!important; height: 7px; width: 7px; background-color: $purple; display: none; }
+	.mobile-dot { display: block; }
+	.header .logo { height: 21px; }
+	.header .logo .icon { height: 21px; }
+	.header .logo .icon path {
+		display: none;
+		&:first-of-type {
+			display: block;
+		}
+	}
 }
 
 @media only screen and (max-width: 560px) { 

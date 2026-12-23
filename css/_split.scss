@@ -327,6 +327,8 @@
     .split-image.custom .image-left .text-container { padding: 0; }
     .split-image.custom .image-container { width: 200px; margin: 0 auto 30px; }
     .split-image.custom .image-left .text-container { text-align: center; }
+
+    #about.split-image .wysiwyg p { text-wrap: balance; }
 }
 
 @media only screen and (max-width: 560px) { 
