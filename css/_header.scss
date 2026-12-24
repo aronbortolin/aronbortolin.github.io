@@ -522,18 +522,9 @@
 	// .header .logo .icon path { display: none !important; }
 	// .header .logo .icon path:first-of-type { display: block !important; }
 
-	.header .logo .icon path {
-	    opacity: 0;
-	}
-
-	.header .logo .icon path:first-of-type {
-	    opacity: 1;
-	}
-
 	.scrolled .dot, .dot { top: 33px!important; left: 45px!important; height: 7px; width: 7px; background-color: $purple; display: none; }
 	.mobile-dot { display: block; }
-	.header .logo { height: 21px; }
-	.header .logo .icon { height: 21px; transition: none; }
+
 }
 
 @media only screen and (max-width: 560px) { 

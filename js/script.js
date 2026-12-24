@@ -224,22 +224,40 @@
 	// ----------------------------------------
 	// Detect Dot position in viewport
 	function getViewportOffset($e) {
-		var $window = $(window),
-		scrollLeft = $window.scrollLeft(),
-		scrollTop = $window.scrollTop(),
-		offset = $e.offset(),
-		rect1 = { x1: scrollLeft, y1: scrollTop, x2: scrollLeft + $window.width(), y2: scrollTop + $window.height() },
-		rect2 = { x1: offset.left, y1: offset.top, x2: offset.left + $e.width(), y2: offset.top + $e.height() };
-		return {
-		    left: offset.left + $e.outerWidth() - 10,
-		    top: offset.top + $e.outerHeight() - 8,
-		};
+	    var offset = $e.offset();
+
+	    return {
+	        left: offset.left + $e.outerWidth() - 10,
+	        top: offset.top + $e.outerHeight() - 8
+	    };
 	}
 
-	// Dot
+	// ----------------------------------------
+	// Dot positioning
+	var ticking = false;
+
+	function updateDotPosition() {
+	    var $position = $(".position");
+
+	    if (!$position.length) return;
+
+	    var viewportOffset = getViewportOffset($position);
+
+	    $(".dot").css({
+	        top: viewportOffset.top,
+	        left: viewportOffset.left
+	    });
+	}
+
 	$(window).on("load scroll resize", function() {
-		var viewportOffset = getViewportOffset($(".position"));
-		$(".dot").css({top: viewportOffset.top, left: viewportOffset.left});
+	    if (ticking) return;
+
+	    ticking = true;
+
+	    requestAnimationFrame(function() {
+	        updateDotPosition();
+	        ticking = false;
+	    });
 	});
 
 	// ----------------------------------------
