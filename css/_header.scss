@@ -401,8 +401,7 @@
 	transform: scale(1);
 	// animation: dotReveal 650ms ease-in-out 0.5s forwards;
 	@include transition("650ms all ease-in-out");
-	visibility: hidden;
-	opacity: 0;
+	display: none;
 }
 
 /*============================================================
@@ -475,7 +474,7 @@
 	.header .actions a { height: 59px; }
 
 	.scrolled .dot, .dot { top: 33px!important; left: 45px!important; height: 7px; width: 7px; background-color: $purple; display: none; }
-	.mobile-dot { 	visibility: visible; opacity: 1; }
+	.mobile-dot { display: block; }
 	.header .logo { height: 21px; }
 	.header .logo .icon { height: 21px; transition: none; }
 	.header .logo .icon path { display: none !important; }
@@ -516,7 +515,7 @@
 	.header.shadow { -webkit-box-shadow: 0px 20px 30px 0px rgba(28,9,80,0.05); -moz-box-shadow: 0 20px 30px 0px rgba(28,9,80,0.05); box-shadow: 0px 20px 30px 0px rgba(28,9,80,0.05); }
 
 	.scrolled .dot, .dot { top: 33px!important; left: 45px!important; height: 7px; width: 7px; background-color: $purple; display: none; }
-	.mobile-dot { 	visibility: visible; opacity: 1; }
+	.mobile-dot { display: block; }
 	.header .logo { height: 21px; }
 	.header .logo .icon { height: 21px; transition: none; }
 	.header .logo .icon path { display: none !important; }
