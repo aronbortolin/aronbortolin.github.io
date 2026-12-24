@@ -397,9 +397,9 @@
 	bottom: 0;
 	left: 25px;
 	z-index: 10;
-	opacity: 0;
-	transform: scale(0);
-	animation: dotReveal 650ms ease-in-out 0.5s forwards;
+	opacity: 1;
+	transform: scale(1);
+	// animation: dotReveal 650ms ease-in-out 0.5s forwards;
 	@include transition("650ms all ease-in-out");
 	visibility: hidden;
 	opacity: 0;
