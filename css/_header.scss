@@ -524,6 +524,8 @@
 
 	.scrolled .dot, .dot { top: 33px!important; left: 45px!important; height: 7px; width: 7px; background-color: $purple; display: none; }
 	.mobile-dot { display: block; }
+	.header .logo .icon path { @include transform(translateY(80px)); }
+	.header .logo .icon path:first-of-type { @include transform(translateY(0)); }
 
 }
 
